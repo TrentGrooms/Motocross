@@ -1,0 +1,44 @@
+﻿@page "/riders"
+@using MotocrossHistory.Data
+@inject MotoContext Db
+
+<h1>Riders</h1>
+
+@if (riders == null || !riders.Any())
+{
+    <p><em>Loading riders...</em></p>
+}
+else
+{
+    <table class="table">
+        <thead>
+        <tr>
+            <th>Name</th><th>Nationality</th><th>250 Wins</th><th>450 Wins</th><th>Championships</th><th>Bio</th>
+        </tr>
+        </thead>
+        <tbody>
+        @foreach (var r in riders)
+        {
+            <tr>
+                <td>@r.Name</td>
+                <td>@r.Nationality</td>
+                <td>@r.Wins250</td>
+                <td>@r.Wins450</td>
+                <td>@r.ChampionshipsCount</td>
+                <td>@r.Bio</td>
+            </tr>
+        }
+        </tbody>
+    </table>
+}
+
+@code {
+    private List<MotocrossHistory.Data.Models.Rider> riders = new();
+
+    protected override void OnInitialized()
+    {
+        riders = Db.Riders
+            .OrderBy(r => r.Name)
+            .ToList();
+    }
+}

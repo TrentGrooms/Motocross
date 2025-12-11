@@ -1,0 +1,36 @@
+.hero[b-wntvs6w9v6] {
+    background-image: url('images/RickyCarmichael.jpg');
+    background-size: cover;
+    background-position: center;
+    height: 400px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 12px;
+    margin-bottom: 30px;
+    box-shadow: 0 4px 18px rgba(0,0,0,0.15);
+}
+
+.hero-content[b-wntvs6w9v6] {
+    background: rgba(0,0,0,0.55);
+    padding: 30px 40px;
+    border-radius: 12px;
+    color: white;
+    text-align: center;
+}
+
+.hero-content h1[b-wntvs6w9v6] {
+    font-size: 42px;
+    margin-bottom: 15px;
+    font-weight: 700;
+}
+
+.hero-content p[b-wntvs6w9v6] {
+    font-size: 18px;
+    line-height: 1.5;
+}
+
+.home-section[b-wntvs6w9v6] {
+    padding: 20px;
+    text-align: center;
+}

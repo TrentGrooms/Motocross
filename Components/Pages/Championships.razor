@@ -1,0 +1,44 @@
+﻿@page "/championships"
+@using MotocrossHistory.Data
+@using MotocrossHistory.Data.Models
+@inject MotoContext Db
+
+<PageTitle>Championships</PageTitle>
+
+<h2>AMA Motocross Champions</h2>
+
+<div class="championship-table-container">
+    <table class="championship-table">
+        <thead>
+        <tr>
+            <th>Year</th>
+            <th>Class</th>
+            <th>Champion</th>
+            <th>Bike</th>
+        </tr>
+        </thead>
+        <tbody>
+        @foreach (var c in championships)
+        {
+            <tr>
+                <td>@c.SeasonYear</td>
+                <td>@c.Class</td>
+                <td>@c.Champion</td>
+                <td>@c.Notes</td>
+            </tr>
+        }
+        </tbody>
+    </table>
+</div>
+
+@code {
+    private List<Championship> championships = new();
+
+    protected override void OnInitialized()
+    {
+        championships = Db.Championships
+            .OrderBy(c => c.SeasonYear)
+            .ThenBy(c => c.Class)
+            .ToList();
+    }
+}
