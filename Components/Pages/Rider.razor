@@ -2,6 +2,8 @@
 @using MotocrossHistory.Data
 @inject MotoContext Db
 
+<PageTitle>Riders</PageTitle>
+
 <h1>Riders</h1>
 
 @if (riders == null || !riders.Any())
@@ -10,26 +12,20 @@
 }
 else
 {
-    <table class="table">
-        <thead>
-        <tr>
-            <th>Name</th><th>Nationality</th><th>250 Wins</th><th>450 Wins</th><th>Championships</th><th>Bio</th>
-        </tr>
-        </thead>
-        <tbody>
+    <div class="riders-grid">
         @foreach (var r in riders)
         {
-            <tr>
-                <td>@r.Name</td>
-                <td>@r.Nationality</td>
-                <td>@r.Wins250</td>
-                <td>@r.Wins450</td>
-                <td>@r.ChampionshipsCount</td>
-                <td>@r.Bio</td>
-            </tr>
+            <div class="rider-card">
+                <div class="rider-info">
+                    <h2>@r.Name</h2>
+                    <p><strong>Nationality:</strong> @r.Nationality</p>
+                    <p><strong>250 Wins:</strong> @r.Wins250 | <strong>450 Wins:</strong> @r.Wins450</p>
+                    <p><strong>Championships:</strong> @r.ChampionshipsCount</p>
+                    <p>@r.Bio</p>
+                </div>
+            </div>
         }
-        </tbody>
-    </table>
+    </div>
 }
 
 @code {

@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("MotocrossHistory")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+a64cadc548dee748cbb35e0ec498366e3c90e144")]
 [assembly: System.Reflection.AssemblyProductAttribute("MotocrossHistory")]
 [assembly: System.Reflection.AssemblyTitleAttribute("MotocrossHistory")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

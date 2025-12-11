@@ -1,0 +1,38 @@
+.championship-table-container[b-drcoyj1e6z] {
+    margin: 40px auto;
+    max-width: 900px;
+    background: #ffffff;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 18px rgba(0, 0, 0, 0.12);
+}
+
+.championship-table[b-drcoyj1e6z] {
+    width: 100%;
+    border-collapse: collapse;
+    font-family: Arial, sans-serif;
+    font-size: 16px;
+}
+
+.championship-table th[b-drcoyj1e6z] {
+    background-color: #d70000; 
+    color: white;
+    padding: 12px;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.championship-table td[b-drcoyj1e6z] {
+    padding: 10px 12px;
+    border-bottom: 1px solid #e0e0e0;
+}
+
+.championship-table tr:nth-child(even)[b-drcoyj1e6z] {
+    background-color: #f9f9f9;
+}
+
+.championship-table tr:hover[b-drcoyj1e6z] {
+    background-color: #ffecec;
+    transition: 0.2s ease;
+}
